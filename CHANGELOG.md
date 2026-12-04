@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- The family list (`family.py`) knows the newest Paragon app: PR7-H (batch renamer and media manager),
+  so links between the apps and the PR7-U offer find it.
+
 ## 0.2.0
 
 - **Schedules work on Linux (PR7-OS)**: each scheduled backup is a systemd user timer (no administrator rights, nothing
