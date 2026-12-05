@@ -52,7 +52,7 @@ def large(scale: int) -> QImage:
     f2.setWeight(QFont.Weight.DemiBold)
     p.setFont(f2)
     p.setPen(QColor(theme.TEXT_DIM))
-    p.drawText(QRectF(0, 226 * scale, w, 16 * scale), Qt.AlignmentFlag.AlignCenter, "UNINSTALLER")
+    p.drawText(QRectF(0, 226 * scale, w, 16 * scale), Qt.AlignmentFlag.AlignCenter, "BACKUPS")
     p.fillRect(QRectF(0, h - 4 * scale, w, 4 * scale), theme.family_gradient(0, 0, w, 0))
     p.end()
     return img
